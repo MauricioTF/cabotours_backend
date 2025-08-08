@@ -32,6 +32,3 @@ Thumbs.db
 
 # Render/Netlify config si no es necesario compartir
 .netlify/
-
-# Sistema de control
-.git/
